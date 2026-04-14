@@ -7,6 +7,7 @@ branches:
   - master
   - develop
   - master-nbn
+  - develop-nbn
 cache:
   directories:
   - "$HOME/.m2/repository"
